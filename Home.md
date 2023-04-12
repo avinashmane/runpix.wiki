@@ -12,6 +12,6 @@ Mobile event management for the running groups worldwide.
 * Photos
 
 # Important links
-* [Wiki] (https://github.com/avinashmane/runpix/wiki)
-* [Feedback and feature requests] (https://github.com/users/avinashmane/projects/1/views/3)
-* [Demo] (https://run-pix.web.app)
+* [Wiki](https://github.com/avinashmane/runpix/wiki)
+* [Feedback and feature requests](https://github.com/users/avinashmane/projects/1/views/3)
+* [Demo](https://run-pix.web.app)
